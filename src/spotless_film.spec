@@ -16,6 +16,7 @@ a = Analysis(
         'PIL',
         'PIL.Image',
         'PIL.ImageTk',
+        'PIL._tkinter_finder',
         'customtkinter',
         'tkinter',
         'numpy',
